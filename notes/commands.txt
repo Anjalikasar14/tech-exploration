@@ -1,0 +1,3 @@
+pwd-show current directory
+ls-list files and folders
+mkdir-create direc
