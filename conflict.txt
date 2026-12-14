@@ -1,1 +1,2 @@
-I am learning Linux
+I am learning Linux.
+I am learning GitHub.
